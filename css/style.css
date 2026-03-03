@@ -40,13 +40,13 @@ ul{
 
 @keyframes changeHero {
     0%{
-        background-image: linear-gradient(0deg, rgba(52, 51, 51, 0.6), rgba(52, 51, 51, 0.6)), url(https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=1600);
+        background-image: linear-gradient(0deg, rgba(52, 51, 51, 0.6), rgba(52, 51, 51, 0.6)), url(/images/hero1.jpg);
     }  
     50% {
-        background-image: linear-gradient(0deg, rgba(52, 51, 51, 0.6), rgba(52, 51, 51, 0.6)), url(https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=1600);
+        background-image: linear-gradient(0deg, rgba(52, 51, 51, 0.6), rgba(52, 51, 51, 0.6)), url(/images/hero2.jpg);
     }
     100%{
-        background-image: linear-gradient(0deg, rgba(52, 51, 51, 0.6), rgba(52, 51, 51, 0.6)), url(https://images.pexels.com/photos/994234/pexels-photo-994234.jpeg?auto=compress&cs=tinysrgb&w=1600);
+        background-image: linear-gradient(0deg, rgba(52, 51, 51, 0.6), rgba(52, 51, 51, 0.6)), url(/images/hero3.jpg);
     }
 }
 
@@ -55,7 +55,7 @@ ul{
     top: 40%;
     left: 10%;
     width: 26%;
-    color: #fff;
+      color: #fff;
     font-family: 'Barlow Semi Condensed';
 }
 
@@ -156,51 +156,62 @@ ul{
 
 /* ------------------ Header ------------------ */
 
-header{
-    font-family: 'Barlow Semi Condensed';
-    padding: 0 70px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    color: #fff;
-    background-color: transparent;
-    width: 100%;
-    height: 70px;
-    position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 4000;
-}
-.header_other_page{
-    background-color: #FFF;
-    height: 90px;
-}
-.header_other_page nav a, .header_other_page h1{
-    color: #2c2c2c;
-}
-.logo a h1{
-    font-weight: 200;
-}
-.logo a{
-    color: #fff;
-}
-.logo h1 i{
-   font-size: 30px;
+/* 1. Reset & General Header Styling */
+header {
+  display: flex;
+  justify-content: space-between; /* Spreads logo, links, and icon apart */
+  align-items: center;           /* Vertically centers everything */
+  padding: 15px 5%;
+  background-color: transparent;        /* Or your preferred color */
+  position: relative;
+  top: 0;
+  z-index: 1000;
 }
 
-nav ul{
-    display: flex;
-    align-items: center;
-    gap: 30px;
+/* 2. Logo Styling */
+.logo-container {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
 }
 
-nav a{
-    font-size: 18px;
-    color: #fff;
+.logo-container img {
+  height: 40px; /* Adjust based on your logo size */
+  margin-right: 10px;
 }
 
-.menu_icon{
-    display: none;
+/* 3. Navigation Links Styling */
+.nav-items {
+  display: flex;
+  list-style: none;
+  gap: 30px; /* Space between links */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.nav-item a:hover {
+  color: #ff6b6b; /* Accent color on hover */
+}
+
+/* 4. Menu Icon & Cart */
+.menu_icon {
+  font-size: 22px;
+  cursor: pointer;
+  display: block; /* Shown by default */
+}
+
+.cart i {
+  font-size: 20px;
 }
 
 
@@ -294,7 +305,7 @@ nav a{
 
 .summer-collection{
     grid-area: summer-collection;
-    background-image:  linear-gradient(to bottom, rgba(255,0,0,0) 30%, rgb(226, 190, 48) 120%), url(../images/new-collection-1.jpg); 
+    background-image:  linear-gradient(to bottom, rgba(255,0,0,0) 30%, rgb(226, 190, 48) 120%), url(../images/collection3.jpg); 
     position: relative;
 }
 .summer-collection a{
@@ -319,7 +330,7 @@ nav a{
 
 .men-collection{
     grid-area: men-collection;
-    background-image:  linear-gradient(to bottom, rgba(255,0,0,0) 20%, rgb(226, 48, 48)  100%), url(../images/men-collection.jpg);
+    background-image:  linear-gradient(to bottom, rgba(255,0,0,0) 20%, rgb(226, 48, 48)  100%), url(../images/collection2.jpg);
     position: relative;
     padding: 0 20px;
 }
@@ -334,7 +345,7 @@ nav a{
 }
 .women-collection{
     grid-area:  women-collection;
-    background-image:  linear-gradient(to bottom, rgba(255,0,0,0) 40%, rgb(226, 48, 48) 100%), url(../images/women-collection-1.jpg);
+    background-image:  linear-gradient(to bottom, rgba(255,0,0,0) 40%, rgb(226, 48, 48) 100%), url(../images/collection1.jpg);
     position: relative;
     padding: 0 20px;
 }
@@ -349,7 +360,7 @@ nav a{
 }
 .free-shipping-collection{
     grid-area: free-shipping-collection;
-    background-image:  linear-gradient(to bottom, rgba(128, 121, 121, 0) 20%, rgb(111, 115, 131) 100%), url(../images/fashion-accessories.jpg); 
+    background-image:  linear-gradient(to bottom, rgba(128, 121, 121, 0) 20%, rgb(111, 115, 131) 100%), url(../images/collection4.jpg); 
     position: relative;
     padding: 0 20px;
 }
